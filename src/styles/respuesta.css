@@ -1,0 +1,60 @@
+/* Contenedor general */
+.respuesta-container {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: sans-serif;
+}
+
+/* Caja donde aparece la pregunta y la respuesta */
+.respuesta-caja {
+  border: 1px solid #ccc;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  text-align: justify; /* ← texto justificado */
+  line-height: 1.6;
+  min-height: 100px;
+}
+
+/* Texto de la pregunta */
+.respuesta-pregunta {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Texto de la respuesta */
+.respuesta-texto {
+  white-space: pre-wrap; /* respeta saltos de línea */
+  color: #000;
+}
+
+/* Zona de entrada */
+.respuesta-inputs {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Input de texto */
+.respuesta-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+}
+
+/* Botón */
+.respuesta-boton {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.respuesta-boton:hover {
+  background-color: #0056b3;
+}
